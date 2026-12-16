@@ -39,6 +39,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0001-two-sum/) | Easy |
 | [0011-container-with-most-water](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0011-container-with-most-water/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0027-remove-element](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0027-remove-element/) | Easy |
 | [0179-largest-number](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0179-largest-number/) | Medium |
 | [0455-assign-cookies](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0455-assign-cookies/) | Easy |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
@@ -51,6 +52,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0011-container-with-most-water/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0027-remove-element](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0027-remove-element/) | Easy |
 | [0455-assign-cookies](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0455-assign-cookies/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
