@@ -58,6 +58,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1046-last-stone-weight](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1046-last-stone-weight/) | Easy |
 | [1122-relative-sort-array](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1122-relative-sort-array/) | Easy |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
+| [3637-trionic-array-i](https://github.com/HeyyNivedh/LeetCode-s/tree/main/3637-trionic-array-i/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
