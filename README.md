@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0001-two-sum/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [1122-relative-sort-array](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1122-relative-sort-array/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -21,6 +22,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0451-sort-characters-by-frequency](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0455-assign-cookies](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0455-assign-cookies/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0905-sort-array-by-parity/) | Easy |
+| [1122-relative-sort-array](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1122-relative-sort-array/) | Easy |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -54,6 +56,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0905-sort-array-by-parity](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0941-valid-mountain-array](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0941-valid-mountain-array/) | Easy |
 | [1046-last-stone-weight](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1046-last-stone-weight/) | Easy |
+| [1122-relative-sort-array](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1122-relative-sort-array/) | Easy |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -79,6 +82,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0455-assign-cookies](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0455-assign-cookies/) | Easy |
+| [1122-relative-sort-array](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1122-relative-sort-array/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -94,4 +98,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0412-fizz-buzz/) | Easy |
+## Counting Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1122-relative-sort-array](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1122-relative-sort-array/) | Easy |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1122-relative-sort-array](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1122-relative-sort-array/) | Easy |
 <!---LeetCode Topics End-->
