@@ -64,6 +64,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0485-max-consecutive-ones](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0704-binary-search](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0704-binary-search/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
+| [0875-koko-eating-bananas](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0941-valid-mountain-array](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0941-valid-mountain-array/) | Easy |
 | [1046-last-stone-weight](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1046-last-stone-weight/) | Easy |
@@ -113,6 +114,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0367-valid-perfect-square](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0367-valid-perfect-square/) | Easy |
 | [0704-binary-search](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0704-binary-search/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
+| [0875-koko-eating-bananas](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0875-koko-eating-bananas/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
