@@ -20,6 +20,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0179-largest-number](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0179-largest-number/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0455-assign-cookies](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0455-assign-cookies/) | Easy |
+| [0905-sort-array-by-parity](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0905-sort-array-by-parity/) | Easy |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -49,6 +50,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0455-assign-cookies](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0455-assign-cookies/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0704-binary-search](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0704-binary-search/) | Easy |
+| [0905-sort-array-by-parity](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0905-sort-array-by-parity/) | Easy |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -63,6 +65,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0283-move-zeroes](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0283-move-zeroes/) | Easy |
 | [0455-assign-cookies](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0455-assign-cookies/) | Easy |
+| [0905-sort-array-by-parity](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0905-sort-array-by-parity/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
