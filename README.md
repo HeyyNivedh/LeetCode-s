@@ -47,6 +47,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0179-largest-number](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0179-largest-number/) | Medium |
 | [0283-move-zeroes](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0283-move-zeroes/) | Easy |
 | [0455-assign-cookies](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0455-assign-cookies/) | Easy |
+| [0485-max-consecutive-ones](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0485-max-consecutive-ones/) | Easy |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
