@@ -101,12 +101,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0035-search-insert-position/) | Easy |
+| [0069-sqrtx](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0069-sqrtx/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0704-binary-search](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0704-binary-search/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0066-plus-one](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0066-plus-one/) | Easy |
+| [0069-sqrtx](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0069-sqrtx/) | Easy |
 | [0412-fizz-buzz](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0412-fizz-buzz/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [2582-pass-the-pillow](https://github.com/HeyyNivedh/LeetCode-s/tree/main/2582-pass-the-pillow/) | Easy |
@@ -127,4 +129,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0435-non-overlapping-intervals](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0435-non-overlapping-intervals/) | Medium |
+## Newton's Method
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0069-sqrtx/) | Easy |
 <!---LeetCode Topics End-->
