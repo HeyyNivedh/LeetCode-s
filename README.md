@@ -96,10 +96,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0066-plus-one](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0066-plus-one/) | Easy |
 | [0412-fizz-buzz](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0412-fizz-buzz/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
+| [2582-pass-the-pillow](https://github.com/HeyyNivedh/LeetCode-s/tree/main/2582-pass-the-pillow/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0412-fizz-buzz/) | Easy |
+| [2582-pass-the-pillow](https://github.com/HeyyNivedh/LeetCode-s/tree/main/2582-pass-the-pillow/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
