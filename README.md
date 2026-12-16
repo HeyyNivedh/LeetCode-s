@@ -10,10 +10,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0179-largest-number](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0179-largest-number/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0451-sort-characters-by-frequency/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0179-largest-number](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0179-largest-number/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0455-assign-cookies](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0455-assign-cookies/) | Easy |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
@@ -33,6 +35,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0179-largest-number](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0179-largest-number/) | Medium |
 | [0455-assign-cookies](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0455-assign-cookies/) | Easy |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 ## Bit Manipulation
@@ -46,6 +49,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0179-largest-number](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0179-largest-number/) | Medium |
 | [0455-assign-cookies](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0455-assign-cookies/) | Easy |
 ## Quicksort
 | Problem Name | Difficulty |
