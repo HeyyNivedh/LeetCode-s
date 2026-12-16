@@ -26,6 +26,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1122-relative-sort-array](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1122-relative-sort-array/) | Easy |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 | [1636-sort-array-by-increasing-frequency](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
+| [1710-maximum-units-on-a-truck](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1710-maximum-units-on-a-truck/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -61,6 +62,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1122-relative-sort-array](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1122-relative-sort-array/) | Easy |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 | [1636-sort-array-by-increasing-frequency](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
+| [1710-maximum-units-on-a-truck](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1710-maximum-units-on-a-truck/) | Easy |
 | [3637-trionic-array-i](https://github.com/HeyyNivedh/LeetCode-s/tree/main/3637-trionic-array-i/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -83,6 +85,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0011-container-with-most-water](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0011-container-with-most-water/) | Medium |
 | [0179-largest-number](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0179-largest-number/) | Medium |
 | [0455-assign-cookies](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0455-assign-cookies/) | Easy |
+| [1710-maximum-units-on-a-truck](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1710-maximum-units-on-a-truck/) | Easy |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
