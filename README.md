@@ -82,6 +82,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 | [1636-sort-array-by-increasing-frequency](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1710-maximum-units-on-a-truck](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1710-maximum-units-on-a-truck/) | Easy |
+| [2161-partition-array-according-to-given-pivot](https://github.com/HeyyNivedh/LeetCode-s/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [3637-trionic-array-i](https://github.com/HeyyNivedh/LeetCode-s/tree/main/3637-trionic-array-i/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -104,6 +105,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0881-boats-to-save-people](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0881-boats-to-save-people/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [2161-partition-array-according-to-given-pivot](https://github.com/HeyyNivedh/LeetCode-s/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -146,6 +148,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0412-fizz-buzz/) | Easy |
+| [2161-partition-array-according-to-given-pivot](https://github.com/HeyyNivedh/LeetCode-s/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2582-pass-the-pillow](https://github.com/HeyyNivedh/LeetCode-s/tree/main/2582-pass-the-pillow/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
