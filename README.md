@@ -14,6 +14,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0179-largest-number](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0179-largest-number/) | Medium |
+| [0344-reverse-string](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0344-reverse-string/) | Easy |
 | [0412-fizz-buzz](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0412-fizz-buzz/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0451-sort-characters-by-frequency/) | Medium |
 ## Sorting
@@ -89,6 +90,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0027-remove-element](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0027-remove-element/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0283-move-zeroes](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0283-move-zeroes/) | Easy |
+| [0344-reverse-string](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0344-reverse-string/) | Easy |
 | [0455-assign-cookies](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0455-assign-cookies/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0977-squares-of-a-sorted-array/) | Easy |
