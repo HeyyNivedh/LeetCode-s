@@ -13,6 +13,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0125-valid-palindrome](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0125-valid-palindrome/) | Easy |
 | [0179-largest-number](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0179-largest-number/) | Medium |
 | [0344-reverse-string](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0344-reverse-string/) | Easy |
 | [0412-fizz-buzz](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0412-fizz-buzz/) | Easy |
@@ -88,6 +89,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0011-container-with-most-water](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0011-container-with-most-water/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0027-remove-element/) | Easy |
+| [0125-valid-palindrome](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0125-valid-palindrome/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0283-move-zeroes](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0344-reverse-string/) | Easy |
