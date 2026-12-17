@@ -27,6 +27,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0451-sort-characters-by-frequency](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
 | [0455-assign-cookies](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0455-assign-cookies/) | Easy |
+| [0881-boats-to-save-people](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0881-boats-to-save-people/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1122-relative-sort-array](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1122-relative-sort-array/) | Easy |
@@ -71,6 +72,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0704-binary-search](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0704-binary-search/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0875-koko-eating-bananas/) | Medium |
+| [0881-boats-to-save-people](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0881-boats-to-save-people/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0941-valid-mountain-array](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0941-valid-mountain-array/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0977-squares-of-a-sorted-array/) | Easy |
@@ -99,6 +101,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0283-move-zeroes](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0344-reverse-string/) | Easy |
 | [0455-assign-cookies](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0455-assign-cookies/) | Easy |
+| [0881-boats-to-save-people](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0881-boats-to-save-people/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Greedy
@@ -109,6 +112,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0435-non-overlapping-intervals](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
 | [0455-assign-cookies](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0455-assign-cookies/) | Easy |
+| [0881-boats-to-save-people](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0881-boats-to-save-people/) | Medium |
 | [1710-maximum-units-on-a-truck](https://github.com/HeyyNivedh/LeetCode-s/tree/main/1710-maximum-units-on-a-truck/) | Easy |
 ## Quicksort
 | Problem Name | Difficulty |
@@ -159,4 +163,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0069-sqrtx/) | Easy |
+## Timsort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0881-boats-to-save-people](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0881-boats-to-save-people/) | Medium |
 <!---LeetCode Topics End-->
