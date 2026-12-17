@@ -21,6 +21,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0016-3sum-closest](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0016-3sum-closest/) | Medium |
 | [0179-largest-number](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0179-largest-number/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0451-sort-characters-by-frequency/) | Medium |
@@ -51,6 +52,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0001-two-sum/) | Easy |
 | [0011-container-with-most-water](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0011-container-with-most-water/) | Medium |
+| [0016-3sum-closest](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0016-3sum-closest/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0027-remove-element/) | Easy |
 | [0033-search-in-rotated-sorted-array](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
@@ -87,6 +89,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0011-container-with-most-water/) | Medium |
+| [0016-3sum-closest](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0016-3sum-closest/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0027-remove-element/) | Easy |
 | [0125-valid-palindrome](https://github.com/HeyyNivedh/LeetCode-s/tree/main/0125-valid-palindrome/) | Easy |
